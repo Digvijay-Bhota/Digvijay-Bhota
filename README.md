@@ -46,6 +46,20 @@ I'm a **BTech graduate in Information Technology** with practical experience in 
 
 
 
+### 📰 AI News Intelligence
+
+A **live technology news site** that groups stories from several publishers into events, each with a short AI brief that links to the original reporting.
+
+- An hourly job reads RSS feeds, removes duplicates, and uses Google Gemini to write the event briefs.
+- Built with TypeScript on Cloudflare Workers (D1 and KV), with a Next.js frontend.
+- Precomputes the event lists into KV each hour to stay within free-tier database limits.
+- The "For You" feed is ranked in the browser, so the reader's ranking profile stays on their device.
+- CI runs type checks and tests on pull requests.
+
+🔗 [Live Site](https://frontend.ai-news-intelligence.workers.dev) · [View Repository](https://github.com/Digvijay-Bhota/ai-news-intelligence)
+
+
+
 ### ⚡ Real-Time React & Supabase Todo Manager
 
 This is a **Modern Full-Stack Todo Application** featuring real-time data synchronization and secure user authentication.
